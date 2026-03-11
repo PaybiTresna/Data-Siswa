@@ -1,0 +1,45 @@
+.bg {
+    margin: auto;
+    text-align: center;
+  }
+  .bg .full {
+    position: fixed;
+    right: 0;
+    left: 0;
+    top: 0;
+    bottom: 0;
+    overflow: hidden;
+    z-index: -100;
+  }
+  .bg video {
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+  }
+  .bg .intro h2 {
+    margin-top: 220px;
+    color: #0c0c0c;
+    font-weight: 600;
+  }
+  .bg .intro p {
+    color: #090909;
+    opacity: 0.7;
+  }
+  .bg .intro button {
+    border: none;
+    background-color: transparent;
+    transition: all 0.3s;
+  }
+  .bg .intro button:hover {
+    transform: scale(1.1);
+  }
+  .bg .intro button a {
+    text-decoration: none;
+    color: #fff;
+    background-color: #2d2d24;
+    border: none;
+    padding: 8px 25px;
+    border-radius: 8px;
+    margin-right: 10px;
+  }
